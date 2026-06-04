@@ -1,0 +1,23 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Asciidoctor PDF",
+            "type": "shell",
+            "command": "docker",
+            "args": [
+                "run", "--rm",
+                "-v", "${workspaceFolder}:/documents/",
+                "asciidoctor/docker-asciidoctor",
+                "asciidoctor-pdf",
+                "-a", "pdf-theme=default-with-fallback-font",
+                "${relativeFile}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true   
+            },
+            "problemMatcher": []
+        }
+    ]
+}

@@ -1,0 +1,10 @@
+log.txt
+Makefile
+makelog
+makelog2
+makelog2.c
+makelog.c
+pipes.c
+printns.c
+typeclient.c
+typeserver.c
